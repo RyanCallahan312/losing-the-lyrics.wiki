@@ -8,7 +8,7 @@ The goal of the game is to finish singing the line in a song karaoke style after
 
 The branch being hosted is an outdated version. The currently worked on branch is the front-end refactor.
 
-***Voice Recognition works using the Web Speech Api. This api is not available in safari and must be enabled on spotify. This app will not work without this!***
+***Voice Recognition works using the Web Speech Api. This api is not available in safari and must be enabled on firefox. This app will not work without this!***
 
 ## How to create a game
 
